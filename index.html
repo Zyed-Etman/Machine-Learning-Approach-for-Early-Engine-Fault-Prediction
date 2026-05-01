@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/styleSheet.css">
+    <title>Machine Learning Approach for Early Engine Fault Prediction</title>
+</head>
+<body>
+    <div class="container-input">
+        
+        <div class="Field">
+        <label for="vib">Vibration</label>
+        <input id="vib" type="number" required placeholder="mm/s" oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);">
+        </div>
+
+        <div class="Field">
+        <label for="temp">Tempreture</label>
+        <input id="temp" type="number" required placeholder="C°" oninput="if(this.value.length > 4) this.value = this.value.slice(0, 4);">
+        </div>
+        <div class="submit">
+        <div>
+            <button class="btn" onclick="calc()">Save</button>
+        </div>
+        <div>
+            <button class="btn" onclick="RandomNumber()">Random Number</button>
+        </div>
+        </div>
+<br><br>
+        <div class="item" id="lifeStatus">Remaining Life: --</div>
+        
+    </div>
+    
+
+
+    
+    <div class="container-auto">
+        <h2>Machine Learning Approach for Early Engine Fault Prediction</h2>
+        <select id="EngineType" class="select-St"> 
+            <option value="">Select Motor</option>
+            <option value="RTA">Wärtsilä-Sulzer RTA96-C</option>
+            <option value="flex">Wärtsilä 25 Fuel flexibility</option>
+        </select>
+        <br><br>
+        <div class="Field">
+        <label for="CL">Cylinders</label>
+        <input  id="CL"  type="text" placeholder="Cylinders" oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);" readonly>
+        </div>
+
+        <div class="Field">
+        <label for="rpm">RPM</label>
+        <input id="rpm"  type="number" placeholder="RPM" oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);" readonly>
+        </div>
+
+        <div class="Field">
+        <label for="Fuel">Fuel type</label>
+        <input id="Fuel"  type="text" placeholder="Fule type" oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);" readonly>
+        </div>
+
+
+
+    </div>
+    <script src="JavaScript/script.js"></script>
+</body>
+</html>

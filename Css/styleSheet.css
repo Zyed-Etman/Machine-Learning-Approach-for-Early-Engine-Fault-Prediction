@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.select-St{
+
+    background-color: #0f172a;
+    color: white;
+}
+.input-data{
+    border-radius: 5px;
+    width: 200px;
+    height: 30px;
+    text-align: center;
+}
+.container-input
+{
+    background: #3e4962;
+    padding: 30px;
+    border-radius: 20px;
+    width: 450px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-right: 20px;
+    height: 360px;
+}
+.container-auto {
+    background: #3e4962;
+    padding: 30px;
+    border-radius: 20px;
+    width: 450px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.Field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+}
+
+
+label
+{
+    width: 100px;
+    
+}
+
+input {
+    flex: 1;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    text-align: center;
+    background-color: #0f172a;
+    color: rgb(255, 255, 255);
+    width: 300px;
+}
+
+
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+select{
+    flex: 1;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+.btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #22c55e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+background: #00a884;
+}
+
+.submit{
+    width: 350px;
+}
